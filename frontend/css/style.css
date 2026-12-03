@@ -1,0 +1,183 @@
+/* HOSPITAL PRO — Identidade visual Neo Healthcare
+   Folha compartilhada. Mantém IDs, estrutura, formulários e scripts existentes. */
+:root {
+  --nh-bg: #f4f6f2;
+  --nh-surface: #ffffff;
+  --nh-surface-soft: #f8faf8;
+  --nh-primary: #78958a;
+  --nh-primary-dark: #49675b;
+  --nh-primary-deep: #344c43;
+  --nh-primary-soft: #e8efea;
+  --nh-border: #e2e8e3;
+  --nh-text: #27352f;
+  --nh-muted: #718078;
+  --nh-success: #4f8a6b;
+  --nh-warning: #bd8a42;
+  --nh-danger: #bd625d;
+  --nh-info: #668a9b;
+  --nh-radius: 15px;
+  --nh-shadow: 0 8px 24px rgba(44, 67, 55, .055);
+  --nh-font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body:not(:has(.tv-container)) {
+  margin: 0 !important;
+  min-height: 100vh;
+  background: var(--nh-bg) !important;
+  color: var(--nh-text) !important;
+  font-family: var(--nh-font) !important;
+  line-height: 1.55;
+}
+body:not(:has(.tv-container)) h1,
+body:not(:has(.tv-container)) h2,
+body:not(:has(.tv-container)) h3,
+body:not(:has(.tv-container)) h4 {
+  color: var(--nh-primary-deep);
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+body:not(:has(.tv-container)) p { color: var(--nh-muted); }
+.container {
+  width: min(1180px, calc(100% - 40px)) !important;
+  max-width: 1180px !important;
+  margin: 28px auto !important;
+  padding: 26px !important;
+  background: var(--nh-surface) !important;
+  border: 1px solid var(--nh-border);
+  border-radius: 20px !important;
+  box-shadow: var(--nh-shadow) !important;
+}
+.navbar {
+  background: rgba(255,255,255,.94) !important;
+  color: var(--nh-text) !important;
+  border-bottom: 1px solid var(--nh-border) !important;
+  box-shadow: 0 2px 12px rgba(44,67,55,.035) !important;
+  backdrop-filter: blur(12px);
+}
+.nav-brand, .nav-brand h1, .nav-brand span, .nav-actions,
+.nav-user, .user-pill, .user-profile { color: var(--nh-primary-deep) !important; }
+.logo-icon {
+  background: var(--nh-primary-soft) !important;
+  color: var(--nh-primary-deep) !important;
+  border-radius: 12px !important;
+}
+.quick-access-panel, .panel, .card, .stat-card, .pacientes-fila,
+.sector-preview-box, .login-card, .modal-box, .box:not(.tv-container .box) {
+  background: var(--nh-surface) !important;
+  border: 1px solid var(--nh-border) !important;
+  border-radius: var(--nh-radius) !important;
+  box-shadow: var(--nh-shadow) !important;
+}
+.card-header, .panel-title, .quick-access-title {
+  color: var(--nh-primary-deep) !important;
+  border-color: var(--nh-border) !important;
+}
+.card-body { color: var(--nh-text); }
+button, .btn, .btn-submit, .btn-cadastrar, .btn-full, .btn-nav,
+.btn-abrir-tv, .btn-tv, .tab-btn.active {
+  background: var(--nh-primary-dark) !important;
+  color: #fff !important;
+  border: 1px solid var(--nh-primary-dark) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font-family: var(--nh-font) !important;
+  font-weight: 650;
+  transition: background .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+button:hover, .btn:hover, .btn-submit:hover, .btn-cadastrar:hover,
+.btn-full:hover, .btn-nav:hover, .btn-abrir-tv:hover, .btn-tv:hover {
+  background: var(--nh-primary-deep) !important;
+  transform: translateY(-1px);
+}
+button:focus-visible, a:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(120,149,138,.28);
+  outline-offset: 2px;
+}
+.btn-nav-danger, .btn-action-delete, .btn-danger-sm {
+  background: #fbefee !important;
+  color: var(--nh-danger) !important;
+  border-color: #f0d9d7 !important;
+}
+.btn-secondary, .btn-sm.btn-secondary, .tab-btn {
+  background: #f1f4f1 !important;
+  color: var(--nh-primary-deep) !important;
+  border: 1px solid var(--nh-border) !important;
+}
+.btn-success, .btn-sm.btn-success, .verde {
+  background: #eaf3ed !important;
+  color: #47765b !important;
+  border-color: #d7e8dc !important;
+}
+.btn-purple, .btn-full.btn-purple { background: var(--nh-primary-dark) !important; }
+input, select, textarea, .form-control, .search-input, .search-bar {
+  max-width: 100%;
+  background: #fff !important;
+  color: var(--nh-text) !important;
+  border: 1px solid #dce5de !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font: inherit;
+}
+input, select, textarea, .form-control { padding: 11px 13px; }
+input::placeholder, textarea::placeholder { color: #9aa79f !important; }
+label, .form-group label { color: #53645a !important; font-weight: 600; }
+table, .users-table, .estoque-table, .med-table {
+  border-color: var(--nh-border) !important;
+}
+thead, th {
+  background: #f3f6f3 !important;
+  color: #52665a !important;
+}
+td, th { border-color: var(--nh-border) !important; }
+tbody tr:hover { background: #f8faf8 !important; }
+.badge, .count-badge, .sector-chip, .chip, .stock-badge {
+  border-radius: 999px !important;
+}
+.badge-success, .badge-active, .stock-ok {
+  background: #eaf3ed !important; color: #47765b !important;
+}
+.badge-warning, .stock-low {
+  background: #fbf2e5 !important; color: #9b7135 !important;
+}
+.badge-danger, .stock-empty {
+  background: #faeceb !important; color: #a6534e !important;
+}
+.modal-overlay { backdrop-filter: blur(4px); }
+.modal-box { color: var(--nh-text); }
+.toast { border-radius: 12px !important; box-shadow: var(--nh-shadow) !important; }
+.empty-state, .empty-icon {
+  color: var(--nh-muted) !important;
+}
+hr { border: 0; border-top: 1px solid var(--nh-border); }
+a { color: var(--nh-primary-dark); }
+a:hover { color: var(--nh-primary-deep); }
+.login-card {
+  width: min(440px, calc(100% - 32px));
+  padding: 34px !important;
+}
+.login-header { color: var(--nh-primary-deep) !important; }
+.dashboard-grid, .main-grid, .atendimento-grid { gap: 20px !important; }
+.stats-bar { gap: 14px !important; }
+.stat-card { padding: 18px !important; }
+.stat-icon { background: var(--nh-primary-soft) !important; color: var(--nh-primary-dark) !important; }
+@media (max-width: 760px) {
+  .container { width: calc(100% - 22px) !important; margin: 12px auto !important; padding: 17px !important; border-radius: 15px !important; }
+  .navbar { padding-left: 14px !important; padding-right: 14px !important; }
+  .dashboard-grid, .main-grid, .atendimento-grid { grid-template-columns: 1fr !important; }
+  .stats-bar { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  .table-responsive { overflow-x: auto; }
+  .login-card { padding: 25px !important; }
+}
+/* Painel de chamada: mantém o layout amplo de TV, com a paleta do sistema. */
+body:has(.tv-container) { background: #344c43 !important; color: #27352f; }
+.tv-container .box {
+  background: #f8faf8 !important;
+  border: 4px solid #dce6dd !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.tv-container .box-title { color: #49675b !important; }
+.tv-container .patient-name { color: #344c43 !important; }
+.tv-container .local-box { background: #e8efea !important; }
